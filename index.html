@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <title>Samita Madav — Cybersecurity & IT Specialist</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="particles"></div>
+
+  <!-- Target-lock cursor layer -->
+  <div id="cursor" class="cursor">
+  <div class="cursor-ring"></div>
+  <div class="cursor-center"></div>
+</div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="logo">
+        <span class="logo-mark">▣</span>
+        <span class="logo-text">samita<span class="accent">.sec</span></span>
+      </a>
+
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme">☾</button>
+        <button class="icon-btn" id="music-toggle" aria-label="Toggle music">♫</button>
+        <a class="header-cta" href="certificates/samita-madav-resume.pdf" download>Resume</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero reveal">
+      <div class="hero-bg-orb orb-left"></div>
+      <div class="hero-bg-orb orb-right"></div>
+
+      <div class="hero-left">
+        <div class="section-label"><span>portfolio</span></div>
+        <h1>SAMITA MADAV</h1>
+        <div class="hero-subtitle">
+          <span id="typed-role"></span>
+          <span class="caret"></span>
+        </div>
+        <p class="hero-text">
+          Cybersecurity & IT specialist focused on VPNs, Zero Trust, IAM, MFA, SIEM, and secure web architectures.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn primary" data-scroll="#projects">View Projects</button>
+          <a class="btn outline" href="certificates/samita-madav-resume.pdf" download>Download Resume</a>
+          <button class="btn outline" data-scroll="#contact">Contact Me</button>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-terminal-wrapper tilt">
+          <div class="hero-terminal">
+            <div class="hero-terminal-grid"></div>
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="terminal-title">samita@matrix-portfolio:~/cyber</div>
+            </div>
+            <div class="terminal-body">
+              <div class="terminal-line">
+                <span class="terminal-prompt">$</span>
+                <span class="terminal-command" id="cmd-line">whoami</span>
+                <span class="terminal-cursor"></span>
+              </div>
+              <div class="terminal-line mt-xs">
+                <span class="terminal-output" id="cmd-output">samita — cybersecurity specialist</span>
+              </div>
+              <div class="terminal-line mt-md">
+                <span class="terminal-prompt">$</span>
+                <span class="terminal-command">status --secure</span>
+              </div>
+              <div class="terminal-line">
+                <span class="terminal-status">✔ vpn mfa zero-trust active</span>
+              </div>
+              <div class="terminal-line mt-md">
+                <span class="terminal-prompt">$</span>
+                <span class="terminal-command">security_toolkit --list</span>
+              </div>
+              <div class="terminal-line">
+                <span class="terminal-output">vpn waf siem burpsuite nmap wireshark python php js</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="reveal">
+      <div class="section-label">about</div>
+      <h2 class="section-title">Modern defensive mindset with hands-on cyber skills.</h2>
+
+      <div class="about-grid">
+        <div>
+          <p class="about-text">
+            I design secure VPN architectures, implement Zero Trust access, strengthen IAM with MFA, and work with SIEM-driven monitoring and web application security.
+          </p>
+        </div>
+        <div class="about-panel">
+          <div class="card">
+            <div class="card-kicker">core-toolkit</div>
+            <div class="chip-row">
+              <span class="chip">VPNs</span>
+              <span class="chip">IPsec</span>
+              <span class="chip">IKEv2</span>
+              <span class="chip">TLS 1.3</span>
+              <span class="chip">Zero Trust</span>
+              <span class="chip">IAM</span>
+              <span class="chip">MFA</span>
+              <span class="chip">BurpSuite</span>
+              <span class="chip">Web App Security</span>
+              <span class="chip">Python</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">PHP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="reveal">
+      <div class="section-label">skills</div>
+      <h2 class="section-title">Skill grid — defense, code, and communication.</h2>
+
+      <div class="skills-grid">
+        <div class="skills-matrix">
+          <div class="matrix-rain"></div>
+        </div>
+
+        <div class="card skill-card tilt">
+          <div class="card-kicker">01</div>
+          <div class="card-title">Cybersecurity & Networking</div>
+          <ul>
+            <li>Network security and segmentation</li>
+            <li>VPN tunneling and secure remote access</li>
+            <li>Firewall and IDS/IPS concepts</li>
+          </ul>
+        </div>
+
+        <div class="card skill-card tilt">
+          <div class="card-kicker">02</div>
+          <div class="card-title">Zero Trust / Access Control</div>
+          <ul>
+            <li>Least privilege and RBAC</li>
+            <li>MFA and IAM enforcement</li>
+            <li>Session and device posture checks</li>
+          </ul>
+        </div>
+
+        <div class="card skill-card tilt">
+          <div class="card-kicker">03</div>
+          <div class="card-title">Security Testing</div>
+          <ul>
+            <li>BurpSuite web security testing</li>
+            <li>OWASP Top 10 mapping</li>
+            <li>Recon and vulnerability analysis</li>
+          </ul>
+        </div>
+
+        <div class="card skill-card tilt">
+          <div class="card-kicker">04</div>
+          <div class="card-title">Programming</div>
+          <ul>
+            <li>Python scripting and tooling</li>
+            <li>JavaScript and modern frontend</li>
+            <li>PHP and SQL for backend</li>
+          </ul>
+        </div>
+
+        <div class="card skill-card tilt">
+          <div class="card-kicker">05</div>
+          <div class="card-title">Cloud & API Security</div>
+          <ul>
+            <li>WAF and API protection concepts</li>
+            <li>HTTPS/TLS hardening</li>
+            <li>Secure token and secret handling</li>
+          </ul>
+        </div>
+
+        <div class="card skill-card tilt">
+          <div class="card-kicker">06</div>
+          <div class="card-title">Soft Skills</div>
+          <ul>
+            <li>Clear documentation</li>
+            <li>Explaining security to non-tech teams</li>
+            <li>Collaboration and ownership</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="reveal">
+      <div class="section-label">experience</div>
+      <h2 class="section-title">Hands-on work across security and web.</h2>
+
+      <div class="exp-grid">
+        <div class="card tilt">
+          <div class="exp-badge">First Quadrant Labs</div>
+          <div class="exp-role">Cybersecurity Specialist</div>
+          <div class="exp-year">2025</div>
+          <ul class="exp-list">
+            <li>Configured VPN with IPsec/IKEv2, TLS 1.3 and MFA.</li>
+            <li>Enabled SIEM activity logging for secure access monitoring.</li>
+            <li>Designed AES-256-GCM password manager prototype with RBAC.</li>
+            <li>Implemented Zero Trust-inspired access policies.</li>
+            <li>Used BurpSuite and OWASP for web security testing.</li>
+          </ul>
+        </div>
+
+        <div class="card tilt">
+          <div class="exp-badge">Levaze Digital</div>
+          <div class="exp-role">Web Development Intern</div>
+          <div class="exp-year">2024</div>
+          <ul class="exp-list">
+            <li>Developed responsive product catalog and cart UIs.</li>
+            <li>Improved layout and navigation for better UX.</li>
+            <li>Collaborated with design and backend teams.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="reveal">
+      <div class="section-label">projects</div>
+      <h2 class="section-title">Security labs and full-stack work.</h2>
+
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="cyber">Cybersecurity</button>
+        <button class="filter-btn" data-filter="networking">Networking</button>
+        <button class="filter-btn" data-filter="web">Web Dev</button>
+        <button class="filter-btn" data-filter="analysis">Tools / Analysis</button>
+      </div>
+
+      <div class="projects-grid">
+        <div class="card project-card tilt" data-category="cyber networking">
+          <div class="project-meta">May 2025</div>
+          <div class="project-title">Secure VPN Deployment</div>
+          <div class="card-body">Implemented IPsec/IKEv2 VPN with TLS 1.3, MFA, and SIEM logging for secure remote communication.</div>
+        </div>
+
+        <div class="card project-card tilt" data-category="cyber networking">
+          <div class="project-meta">Aug 2025</div>
+          <div class="project-title">Secure Remote Access Solution</div>
+          <div class="card-body">Built a Zero Trust remote access model using MFA, AES-256, and IAM-based access control.</div>
+        </div>
+
+        <div class="card project-card tilt" data-category="cyber">
+          <div class="project-meta">Jun 2025</div>
+          <div class="project-title">Secure Password Manager</div>
+          <div class="card-body">Developed encrypted password vault using AES-256-GCM, MFA and RBAC.</div>
+        </div>
+
+        <div class="card project-card tilt" data-category="cyber networking">
+          <div class="project-meta">Jul 2025</div>
+          <div class="project-title">IoT Device Security Framework</div>
+          <div class="card-body">Designed IoT architecture with TLS 1.3, firmware verification and anomaly detection concepts.</div>
+        </div>
+
+        <div class="card project-card tilt" data-category="cyber analysis">
+          <div class="project-meta">Sept 2025</div>
+          <div class="project-title">BurpSuite Host Header Injection Testing</div>
+          <div class="card-body">Performed Host Header Injection using BurpSuite repeater to find validation weaknesses.</div>
+        </div>
+
+        <div class="card project-card tilt" data-category="cyber analysis">
+          <div class="project-meta">Oct 2025</div>
+          <div class="project-title">Cybersecurity Threat & Training Analysis</div>
+          <div class="card-body">Analyzed threats and built OWASP-aligned training modules for security awareness.</div>
+        </div>
+
+        <div class="card project-card tilt" data-category="analysis cyber">
+          <div class="project-meta">Apr 2025</div>
+          <div class="project-title">Cloud & API Architecture Analysis</div>
+          <div class="card-body">Performed API enumeration, WAF detection, and infrastructure mapping for security review.</div>
+        </div>
+
+        <div class="card project-card tilt" data-category="web">
+          <div class="project-meta">2025</div>
+          <div class="project-title">Hotel Management Website</div>
+          <div class="card-body">Created a hotel reservation system using PHP, MySQL, HTML, CSS, and JavaScript.</div>
+        </div>
+
+        <div class="card project-card tilt" data-category="web">
+          <div class="project-meta">2024</div>
+          <div class="project-title">E-commerce Front-End — Levaze Digital</div>
+          <div class="card-body">Built responsive catalog and cart interfaces for an e-commerce platform.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW EDUCATION SECTION -->
+    <section id="education" class="reveal">
+      <div class="section-label">education</div>
+      <h2 class="section-title">Academic journey — building a strong tech foundation.</h2>
+
+      <div class="card">
+        <div class="edu-timeline">
+          <div class="edu-item">
+            <div class="edu-dot"></div>
+            <div class="edu-card">
+              <h3 class="edu-title">Bachelor of Science (B.Sc.) in Information Technology</h3>
+              <p class="edu-meta">2023–2026 (Expected) • Thakur Ramnarayan College of Arts & Commerce, Mumbai</p>
+              <p class="edu-desc">
+                Developing a security-first mindset with coursework in networking, operating systems, databases, and hands-on cybersecurity labs.
+              </p>
+            </div>
+          </div>
+
+          <div class="edu-item">
+            <div class="edu-dot"></div>
+            <div class="edu-card">
+              <h3 class="edu-title">Higher Secondary Certificate (HSC)</h3>
+              <p class="edu-meta">2023 • Thakur Ramnarayan College of Arts & Commerce • 74.50%</p>
+              <p class="edu-desc">
+                Built a strong base in information technology, mathematics, and communication — shaping interest in cybersecurity and problem solving.
+              </p>
+            </div>
+          </div>
+
+          <div class="edu-item">
+            <div class="edu-dot"></div>
+            <div class="edu-card">
+              <h3 class="edu-title">Secondary School Certificate (SSC)</h3>
+              <p class="edu-meta">2021 • Sardar Vallabhbhai Patel Vidyalaya • 71.80%</p>
+              <p class="edu-desc">
+                Strengthened core analytical skills and discipline, laying the foundation for a future in technology and security.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END EDUCATION -->
+
+    <section id="certificates" class="reveal">
+      <div class="section-label">certificates</div>
+      <h2 class="section-title">Verified skills and credentials.</h2>
+
+      <div class="certs-wrapper tilt" id="certs-wrapper">
+        <div class="certs-overlay-label"></div>
+
+        <div class="certs-scroller" id="certs-scroller">
+          <div class="cert-card" data-pdf="certificates/cc-domain1.pdf">
+            <div class="cert-title">ISC2 CC — Domain 1</div>
+            <div class="cert-provider">ISC2</div>
+            <div class="cert-actions">
+              <button class="cert-btn view">View</button>
+              <a class="cert-btn download" href="certificates/cc-domain1.pdf" download>Download</a>
+            </div>
+          </div>
+
+          <div class="cert-card" data-pdf="certificates/cc-domain2.pdf">
+            <div class="cert-title">ISC2 CC — Domain 2</div>
+            <div class="cert-provider">ISC2</div>
+            <div class="cert-actions">
+              <button class="cert-btn view">View</button>
+              <a class="cert-btn download" href="certificates/cc-domain2.pdf" download>Download</a>
+            </div>
+          </div>
+
+          <div class="cert-card" data-pdf="certificates/cc-domain3.pdf">
+            <div class="cert-title">ISC2 CC — Domain 3</div>
+            <div class="cert-provider">ISC2</div>
+            <div class="cert-actions">
+              <button class="cert-btn view">View</button>
+              <a class="cert-btn download" href="certificates/cc-domain3.pdf" download>Download</a>
+            </div>
+          </div>
+
+          <div class="cert-card" data-pdf="certificates/cc-domain4.pdf">
+            <div class="cert-title">ISC2 CC — Domain 4</div>
+            <div class="cert-provider">ISC2</div>
+            <div class="cert-actions">
+              <button class="cert-btn view">View</button>
+              <a class="cert-btn download" href="certificates/cc-domain4.pdf" download>Download</a>
+            </div>
+          </div>
+
+          <div class="cert-card" data-pdf="certificates/cc-domain5.pdf">
+            <div class="cert-title">ISC2 CC — Domain 5</div>
+            <div class="cert-provider">ISC2</div>
+            <div class="cert-actions">
+              <button class="cert-btn view">View</button>
+              <a class="cert-btn download" href="certificates/cc-domain5.pdf" download>Download</a>
+            </div>
+          </div>
+
+          <div class="cert-card" data-pdf="certificates/dsa.pdf">
+            <div class="cert-title">DSA Certificate</div>
+            <div class="cert-provider">Programming Foundations</div>
+            <div class="cert-actions">
+              <button class="cert-btn view">View</button>
+              <a class="cert-btn download" href="certificates/dsa.pdf" download>Download</a>
+            </div>
+          </div>
+
+          <div class="cert-card" data-pdf="certificates/fortinet-cybersecurity.pdf">
+            <div class="cert-title">Fortinet Cybersecurity</div>
+            <div class="cert-provider">Fortinet</div>
+            <div class="cert-actions">
+              <button class="cert-btn view">View</button>
+              <a class="cert-btn download" href="certificates/fortinet-cybersecurity.pdf" download>Download</a>
+            </div>
+          </div>
+
+          <div class="cert-card" data-pdf="certificates/fortinet-threat-landscape.pdf">
+            <div class="cert-title">Fortinet Threat Landscape 3.0</div>
+            <div class="cert-provider">Fortinet</div>
+            <div class="cert-actions">
+              <button class="cert-btn view">View</button>
+              <a class="cert-btn download" href="certificates/fortinet-threat-landscape.pdf" download>Download</a>
+            </div>
+          </div>
+
+          <div class="cert-card" data-pdf="certificates/kotlin-app.pdf">
+            <div class="cert-title">Kotlin App — SINE IIT Bombay</div>
+            <div class="cert-provider">SINE, IIT Bombay</div>
+            <div class="cert-actions">
+              <button class="cert-btn view">View</button>
+              <a class="cert-btn download" href="certificates/kotlin-app.pdf" download>Download</a>
+            </div>
+          </div>
+
+          <div class="cert-card" data-pdf="certificates/web-dev-internship.pdf">
+            <div class="cert-title">Web Dev Internship</div>
+            <div class="cert-provider">Levaze Digital</div>
+            <div class="cert-actions">
+              <button class="cert-btn view">View</button>
+              <a class="cert-btn download" href="certificates/web-dev-internship.pdf" download>Download</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+  <div class="section-label">contact</div>
+  <h2 class="section-title">Let’s connect.</h2>
+
+  <div class="contact-container">
+
+    <!-- LEFT PANEL -->
+    <div class="contact-info card tilt">
+
+      <h3 class="contact-heading">Reach Me</h3>
+
+      <div class="info-row">
+        <i class="icon-mail"></i>
+        <div>
+          <span class="info-label">Email</span>
+          <a href="mailto:Samitamadav@gmail.com">Samitamadav@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="info-row">
+        <i class="icon-phone"></i>
+        <div>
+          <span class="info-label">Phone</span>
+          <a href="tel:+918652705925">+91 8652705925</a>
+        </div>
+      </div>
+
+      <div class="info-row">
+        <i class="icon-linkedin"></i>
+        <div>
+          <span class="info-label">LinkedIn</span>
+          <a href="https://linkedin.com/in/samita-madav" target="_blank">
+            linkedin.com/in/samita-madav
+          </a>
+        </div>
+      </div>
+
+      <a class="resume-download-btn" href="certificates/samita-madav-resume.pdf" download>
+        ⬇ Download Resume
+      </a>
+    </div>
+
+    <!-- FORM PANEL -->
+    <div class="contact-form-panel card tilt">
+        <form 
+  id="contact-form"
+  class="contact-form"
+  action="https://formsubmit.co/samitamadav@gmail.com"
+  method="POST"
+>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label>Name</label>
+            <input id="name" required />
+          </div>
+
+          <div class="form-field">
+            <label>Email</label>
+            <input id="email" type="email" required />
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label>Subject</label>
+          <input id="subject" required />
+        </div>
+
+        <div class="form-field">
+          <label>Message</label>
+          <textarea id="message" rows="4" required></textarea>
+        </div>
+
+        <button type="submit" class="btn primary contact-submit">Send Message</button>
+        <input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_subject" value="New Portfolio Message!">
+<div id="thankyou-popup" class="thankyou-popup">
+  <div class="thankyou-content">
+    <h3>Thank You! 🎉</h3>
+    <p>Your message has been successfully sent.</p>
+    <button id="close-popup">Close</button>
+  </div>
+</div>
+
+
+      </form>
+    </div>
+
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> Samita Madav · Matrix Cybersecurity Portfolio</span>
+      <span class="footer-right">
+        <span class="footer-dot"></span>
+        <span class="mono">status: <span class="accent">secure</span></span>
+      </span>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="cert-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <div class="modal-title">
+          <span id="modal-title-text">Certificate</span>
+        </div>
+        <button class="modal-close-btn" id="modal-close">✕</button>
+      </div>
+      <div class="modal-body">
+        <iframe id="modal-frame" title="Certificate PDF"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <audio id="bg-music" loop preload="auto">
+    <source src="assets/music/lofi-tech.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
